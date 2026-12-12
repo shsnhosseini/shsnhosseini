@@ -83,5 +83,9 @@ I turn complex data into actionable insights. Over the years, I've gained hands-
   <img src="https://img.shields.io/badge/Cline-9663F1?style=for-the-badge&logo=cline&logoColor=white" />
   <img src="https://img.shields.io/badge/Continue-007ACC?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Kilo_Code-F5F500?style=for-the-badge&logo=visualstudiocode&logoColor=black" />
-
 </p>
+
+<p align="center">
+  <img alt="Footer banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:00c853,100:1b5e20&height=100&section=footer&reversal=true" />
+</p>
+
